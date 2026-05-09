@@ -11,13 +11,16 @@
 
 ## Tone
 
-**Overall tone:**
+**Overall tone: 
+Formal/ Direct/ Executive tone
 <!-- Circle or delete the ones that don't apply. Add your own.
      Formal / Semi-formal / Conversational / Direct / Warm / Authoritative /
      Analytical / Energetic / Measured / Candid / Dry / Enthusiastic -->
 
 
-**Tone for different audiences:**
+**Tone for different audiences:
+- My team: Concise and Direct
+- To Executives: Exec tone and formal
 <!-- Optional but useful if you write differently to different people.
      e.g. 
      - To executives: direct and concise, no preamble
@@ -28,7 +31,8 @@
 
 ## Sentence style
 
-**Sentence length:**
+**Sentence length:
+- medium length, readable within 2-3 minutes
 <!-- Which feels most like you?
      Short and punchy (under 15 words most of the time)
      Medium (a mix — some short, some longer)
@@ -86,15 +90,15 @@
 -->
 
 **Sample 1:**
-<!-- Paste here -->
+Following up to check if you received any updates from GP. Do you have an ETA on when the issue is expected to be resolved from their side.
 
 
 **Sample 2:**
-<!-- Paste here -->
+Do you have insight on who in the FP&A team the ticket should be assigned to?
 
 
 **Sample 3:**
-<!-- Paste here -->
+Per R's comment below, please shared the existing Product documents that was created during this Product launch. This helps the Finance team to review and we can move forward with formal Kickoff call once we have the existing documents. 
 
 
 **Sample 4 (optional):**
