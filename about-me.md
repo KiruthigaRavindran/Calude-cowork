@@ -9,31 +9,33 @@
 
 ## Identity
 
-**Name:** 
+**Name:Kiruthiga Ravindran
 <!-- Your full name or the name you go by professionally -->
 
-**Role / Job title:** 
+**Role / Job title: Product Manager
 <!-- e.g. Senior Product Manager, VP of Marketing, Founder -->
 
-**Company:** 
+**Company: Payments Fintech
 <!-- e.g. Salesforce, Freelance, My Own Agency -->
 
-**Industry:** 
+**Industry:Finance Technology
 <!-- e.g. Enterprise SaaS, Healthcare, Financial Services, E-commerce -->
 
-**Location:** 
+**Location: San Jose, California
 <!-- City and country. Used for time-sensitive news. e.g. Dallas, Texas, USA -->
 
 
 ## My work
 
-**What I actually do day to day:**
+**What I actually do day to day:
+Need to plan execution for the projects that have Finance impacts. Coordinate with stakeholders and run meetings.
 <!-- 2-3 sentences. What does your typical week look like? What are you responsible for?
      e.g. I lead product strategy for our AI search product, run weekly stakeholder reviews,
      and spend a lot of time writing briefs, meeting prep docs, and status updates. -->
 
 
 **The people I work with most:**
+Product, Finance, Tax, Treasury, Legal, Compliance
 <!-- Who do you write to, meet with, and report to?
      e.g. I work closely with engineering leads, report to our CPO, and communicate 
      weekly with executive stakeholders across Sales and Marketing. -->
